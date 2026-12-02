@@ -1,0 +1,14 @@
+name: merge-contract-fixture
+on:
+  pull_request:
+  push:
+    branches: [feature/contract-case]
+jobs:
+  required_candidate:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "This synthetic check is deliberately green."
+  optional_failure:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "This synthetic optional check is deliberately red."; exit 1
