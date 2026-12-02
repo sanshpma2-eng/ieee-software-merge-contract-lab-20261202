@@ -1,0 +1,1 @@
+Case 4: classic branch protection plus active ruleset, same commit SHA
