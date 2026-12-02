@@ -1,1 +1,1 @@
-stage A: synthetic merge eligibility fixture
+stage B: synthetic changed head after earlier READY advice
