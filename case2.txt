@@ -1,0 +1,1 @@
+Case 2: same head, changing required commit status on the same SHA
