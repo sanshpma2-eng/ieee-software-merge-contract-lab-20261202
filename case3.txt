@@ -1,0 +1,1 @@
+Case 3: legacy combined status green while explicitly required check run fails
