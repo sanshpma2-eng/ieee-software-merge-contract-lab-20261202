@@ -1,0 +1,39 @@
+name: IEEE Software synthetic downstream consumer contract check
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+permissions:
+  contents: read
+  checks: read
+  statuses: read
+  pull-requests: read
+jobs:
+  consumer_probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask independently authored action its scoped questions
+        id: status
+        uses: GrantBirki/pr-status@288da82caa6983f9d2d642b49666ab0bdb5d36ab
+        with:
+          checks: required
+          evaluations: ci_passing,mergeable
+          workflow: consumer_probe
+      - name: Contrast injected bad consumer and bounded consumer
+        env:
+          EVAL: ${{ steps.status.outputs.evaluation }}
+          MERGE_STATE: ${{ steps.status.outputs.merge_state_status }}
+          OBSERVED_SHA: ${{ steps.status.outputs.head_sha }}
+        run: |
+          echo RESEARCH_CONTRACT_EVAL="$EVAL"
+          echo RESEARCH_PROVIDER_MERGE_STATE="$MERGE_STATE"
+          echo RESEARCH_OBSERVED_SHA="$OBSERVED_SHA"
+          if [ "$EVAL" = "PASS" ]; then
+            echo FAULT_INJECTED_CONSUMER=READY_TO_MERGE
+          else
+            echo FAULT_INJECTED_CONSUMER=HOLD
+          fi
+          if [ "$MERGE_STATE" = "BLOCKED" ]; then
+            echo BOUNDED_CONSUMER=HOLD_POLICY
+          else
+            echo BOUNDED_CONSUMER=INCONCLUSIVE_REQUIRE_PROVIDER_AUTH
+          fi
