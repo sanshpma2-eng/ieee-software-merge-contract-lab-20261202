@@ -1,0 +1,1 @@
+Independent live mutation-harness demonstration PR6. Synthetic fixture only.
