@@ -1,0 +1,46 @@
+name: IEEE Software synthetic external-action prospective check
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+permissions:
+  contents: read
+  checks: read
+  statuses: read
+  pull-requests: read
+jobs:
+  required_probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Evaluate required CI using pinned external action
+        uses: GrantBirki/pr-status@288da82caa6983f9d2d642b49666ab0bdb5d36ab
+        id: status
+        with:
+          checks: required
+          evaluations: ci_passing
+          workflow: required_probe
+      - name: Report required-only signal
+        run: 'echo RESEARCH_REQUIRED_CI=${{ steps.status.outputs.commit_status }} RESEARCH_REQUIRED_EVAL=${{ steps.status.outputs.evaluation }} RESEARCH_HEAD=${{ steps.status.outputs.head_sha }}'
+  all_probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Evaluate all CI using pinned external action
+        uses: GrantBirki/pr-status@288da82caa6983f9d2d642b49666ab0bdb5d36ab
+        id: status
+        with:
+          checks: all
+          evaluations: ci_passing
+          workflow: all_probe
+      - name: Report all-check signal
+        run: 'echo RESEARCH_ALL_CI=${{ steps.status.outputs.commit_status }} RESEARCH_ALL_EVAL=${{ steps.status.outputs.evaluation }}'
+  merge_probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Evaluate mergeability independently
+        uses: GrantBirki/pr-status@288da82caa6983f9d2d642b49666ab0bdb5d36ab
+        id: status
+        with:
+          checks: required
+          evaluations: mergeable
+          workflow: merge_probe
+      - name: Report provider merge state signal
+        run: 'echo RESEARCH_MERGEABLE=${{ steps.status.outputs.mergeable_state }} RESEARCH_MERGE_EVAL=${{ steps.status.outputs.evaluation }}'
