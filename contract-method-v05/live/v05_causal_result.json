@@ -1,0 +1,8 @@
+{
+  "status": "TARGETED_RULESET_REFUSAL",
+  "merge_http": 405,
+  "message": "Repository rule violations found\n\nRequired status check \"research/replay-extra-v03\" is expected.\n\n",
+  "head_sha": "fedd29130c15dfe228129be4148badb022d76eb4",
+  "ruleset_id": 28717436,
+  "causal_check_matched": true
+}

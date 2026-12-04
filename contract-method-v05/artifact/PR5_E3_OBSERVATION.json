@@ -1,0 +1,17 @@
+{
+  "source": "GitHub Actions run 47246767740 attempt 3 and synthetic PR #5 merge refusal",
+  "source_url": "https://github.com/sanshpma2-eng/ieee-software-merge-contract-lab-20261202/actions/runs/47246767740",
+  "pr_url": "https://github.com/sanshpma2-eng/ieee-software-merge-contract-lab-20261202/pull/5",
+  "head_sha": "bf7e74a07e665b8b909b8a3bd1eb3d824906e6dd",
+  "expected_sha": "bf7e74a07e665b8b909b8a3bd1eb3d824906e6dd",
+  "required_eval": "PASS",
+  "all_eval": "FAIL",
+  "mergeable_eval": "PASS",
+  "merge_state_status": "BLOCKED",
+  "classic_required": ["research/required-ci"],
+  "additional_active_ruleset_required": ["research/prospective-extra-gate"],
+  "additional_status_present": false,
+  "provider_merge_http": 405,
+  "provider_message": "Repository rule violations found; Required status check research/prospective-extra-gate is expected",
+  "provenance_note": "Manually transcribed from frozen study result Markdown and GitHub job logs, not a raw JSON API payload; all fields observed in earlier work."
+}

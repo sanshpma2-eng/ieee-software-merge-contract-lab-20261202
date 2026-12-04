@@ -1,0 +1,92 @@
+test_409_is_head_conflict_not_ruleset_deny (test_new_adversarial_v05.ProspectiveGuardTests.test_409_is_head_conflict_not_ruleset_deny) ... FAIL
+test_changed_test_merge_sha_is_unknown (test_new_adversarial_v05.ProspectiveGuardTests.test_changed_test_merge_sha_is_unknown) ... FAIL
+test_dry_run_still_default (test_new_adversarial_v05.ProspectiveGuardTests.test_dry_run_still_default) ... ok
+test_failed_baseline_check_prevents_rule_mutation (test_new_adversarial_v05.ProspectiveGuardTests.test_failed_baseline_check_prevents_rule_mutation) ... FAIL
+test_late_appearing_test_merge_sha_is_unknown (test_new_adversarial_v05.ProspectiveGuardTests.test_late_appearing_test_merge_sha_is_unknown) ... FAIL
+test_missing_baseline_check_prevents_rule_mutation (test_new_adversarial_v05.ProspectiveGuardTests.test_missing_baseline_check_prevents_rule_mutation) ... FAIL
+test_stable_no_merge_sha_only_observed_check_scope (test_new_adversarial_v05.ProspectiveGuardTests.test_stable_no_merge_sha_only_observed_check_scope) ... ok
+test_targeted_refusal_is_identified (test_new_adversarial_v05.ProspectiveGuardTests.test_targeted_refusal_is_identified) ... FAIL
+test_unrelated_405_does_not_pass_causal_test (test_new_adversarial_v05.ProspectiveGuardTests.test_unrelated_405_does_not_pass_causal_test) ... FAIL
+
+======================================================================
+FAIL: test_409_is_head_conflict_not_ruleset_deny (test_new_adversarial_v05.ProspectiveGuardTests.test_409_is_head_conflict_not_ruleset_deny)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/IEEE_Software_Continuation_20261203/tests/test_new_adversarial_v05.py", line 58, in test_409_is_head_conflict_not_ruleset_deny
+    self.assertEqual(r['status'],'HEAD_CONFLICT')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'PROVIDER_REFUSAL' != 'HEAD_CONFLICT'
+- PROVIDER_REFUSAL
++ HEAD_CONFLICT
+
+
+======================================================================
+FAIL: test_changed_test_merge_sha_is_unknown (test_new_adversarial_v05.ProspectiveGuardTests.test_changed_test_merge_sha_is_unknown)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/IEEE_Software_Continuation_20261203/tests/test_new_adversarial_v05.py", line 77, in test_changed_test_merge_sha_is_unknown
+    self.assertEqual(m.evaluate(s)['decision'],'INCONCLUSIVE')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'OBSERVED_HEAD_CHECKS_PASS' != 'INCONCLUSIVE'
+- OBSERVED_HEAD_CHECKS_PASS
++ INCONCLUSIVE
+
+
+======================================================================
+FAIL: test_failed_baseline_check_prevents_rule_mutation (test_new_adversarial_v05.ProspectiveGuardTests.test_failed_baseline_check_prevents_rule_mutation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/IEEE_Software_Continuation_20261203/tests/test_new_adversarial_v05.py", line 69, in test_failed_baseline_check_prevents_rule_mutation
+    with self.assertRaises(h.ProviderError):h.trial(f,h.ALLOW,6,pathlib.Path(d)/'log.jsonl',True)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: ProviderError not raised
+
+======================================================================
+FAIL: test_late_appearing_test_merge_sha_is_unknown (test_new_adversarial_v05.ProspectiveGuardTests.test_late_appearing_test_merge_sha_is_unknown)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/IEEE_Software_Continuation_20261203/tests/test_new_adversarial_v05.py", line 80, in test_late_appearing_test_merge_sha_is_unknown
+    self.assertEqual(m.evaluate(s)['decision'],'INCONCLUSIVE')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'OBSERVED_HEAD_CHECKS_PASS' != 'INCONCLUSIVE'
+- OBSERVED_HEAD_CHECKS_PASS
++ INCONCLUSIVE
+
+
+======================================================================
+FAIL: test_missing_baseline_check_prevents_rule_mutation (test_new_adversarial_v05.ProspectiveGuardTests.test_missing_baseline_check_prevents_rule_mutation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/IEEE_Software_Continuation_20261203/tests/test_new_adversarial_v05.py", line 63, in test_missing_baseline_check_prevents_rule_mutation
+    with self.assertRaises(h.ProviderError):h.trial(f,h.ALLOW,6,pathlib.Path(d)/'log.jsonl',True)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: ProviderError not raised
+
+======================================================================
+FAIL: test_targeted_refusal_is_identified (test_new_adversarial_v05.ProspectiveGuardTests.test_targeted_refusal_is_identified)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/IEEE_Software_Continuation_20261203/tests/test_new_adversarial_v05.py", line 45, in test_targeted_refusal_is_identified
+    self.assertEqual(r['status'],'TARGETED_RULESET_REFUSAL')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'PROVIDER_REFUSAL' != 'TARGETED_RULESET_REFUSAL'
+- PROVIDER_REFUSAL
++ TARGETED_RULESET_REFUSAL
+
+
+======================================================================
+FAIL: test_unrelated_405_does_not_pass_causal_test (test_new_adversarial_v05.ProspectiveGuardTests.test_unrelated_405_does_not_pass_causal_test)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/IEEE_Software_Continuation_20261203/tests/test_new_adversarial_v05.py", line 52, in test_unrelated_405_does_not_pass_causal_test
+    self.assertEqual(r['status'],'INDETERMINATE_REFUSAL')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'PROVIDER_REFUSAL' != 'INDETERMINATE_REFUSAL'
+- PROVIDER_REFUSAL
++ INDETERMINATE_REFUSAL
+
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.006s
+
+FAILED (failures=7)

@@ -1,0 +1,14 @@
+test_409_is_head_conflict_not_ruleset_deny (test_new_adversarial_v05.ProspectiveGuardTests.test_409_is_head_conflict_not_ruleset_deny) ... ok
+test_changed_test_merge_sha_is_unknown (test_new_adversarial_v05.ProspectiveGuardTests.test_changed_test_merge_sha_is_unknown) ... ok
+test_dry_run_still_default (test_new_adversarial_v05.ProspectiveGuardTests.test_dry_run_still_default) ... ok
+test_failed_baseline_check_prevents_rule_mutation (test_new_adversarial_v05.ProspectiveGuardTests.test_failed_baseline_check_prevents_rule_mutation) ... ok
+test_late_appearing_test_merge_sha_is_unknown (test_new_adversarial_v05.ProspectiveGuardTests.test_late_appearing_test_merge_sha_is_unknown) ... ok
+test_missing_baseline_check_prevents_rule_mutation (test_new_adversarial_v05.ProspectiveGuardTests.test_missing_baseline_check_prevents_rule_mutation) ... ok
+test_stable_no_merge_sha_only_observed_check_scope (test_new_adversarial_v05.ProspectiveGuardTests.test_stable_no_merge_sha_only_observed_check_scope) ... ok
+test_targeted_refusal_is_identified (test_new_adversarial_v05.ProspectiveGuardTests.test_targeted_refusal_is_identified) ... ok
+test_unrelated_405_does_not_pass_causal_test (test_new_adversarial_v05.ProspectiveGuardTests.test_unrelated_405_does_not_pass_causal_test) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.003s
+
+OK

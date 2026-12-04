@@ -1,0 +1,20 @@
+PREFLIGHT
+PRECONDITIONS_OK
+✓ Pull request sanshpma2-eng/ieee-software-merge-contract-lab-20261202#6 is marked as "ready for review"
+HARNESS_RUN_BEGIN
+{
+  "status": "TARGETED_RULESET_REFUSAL",
+  "merge_http": 405,
+  "message": "Repository rule violations found\n\nRequired status check \"research/replay-extra-v03\" is expected.\n\n",
+  "head_sha": "fedd29130c15dfe228129be4148badb022d76eb4",
+  "ruleset_id": 28717436,
+  "causal_check_matched": true
+}
+HARNESS_COMPLETED
+✓ Pull request sanshpma2-eng/ieee-software-merge-contract-lab-20261202#6 is converted to "draft"
+FINAL_RULESETS
+FINAL_CLASSIC
+FINAL_PR6
+[]
+{"admin":true,"required":["research/required-ci"]}
+{"draft":true,"head":"fedd29130c15dfe228129be4148badb022d76eb4","merged":false,"state":"open"}

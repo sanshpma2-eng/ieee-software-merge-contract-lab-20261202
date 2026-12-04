@@ -1,0 +1,50 @@
+test_bounded_consumer_withholds_on_actual_block (test_consumer_contract.ConsumerContract.test_bounded_consumer_withholds_on_actual_block) ... ok
+test_changed_head_never_reuses_old_positive (test_consumer_contract.ConsumerContract.test_changed_head_never_reuses_old_positive) ... ok
+test_fault_injected_consumer_claims_ready_on_PR5_E3 (test_consumer_contract.ConsumerContract.test_fault_injected_consumer_claims_ready_on_PR5_E3) ... ok
+test_missing_head_provenance_is_not_ready (test_consumer_contract.ConsumerContract.test_missing_head_provenance_is_not_ready) ... ok
+test_positive_covered_checks_still_not_authorization (test_consumer_contract.ConsumerContract.test_positive_covered_checks_still_not_authorization) ... ok
+test_required_check_failure_prevents_scoped_positive (test_consumer_contract.ConsumerContract.test_required_check_failure_prevents_scoped_positive) ... ok
+test_A1_limited_status_expected_app_unverifiable (test_inspector_adversarial.Attacks.test_A1_limited_status_expected_app_unverifiable) ... ok
+test_A1_wrong_app_when_only_runs (test_inspector_adversarial.Attacks.test_A1_wrong_app_when_only_runs) ... ok
+test_A2_test_merge_sha_failing (test_inspector_adversarial.Attacks.test_A2_test_merge_sha_failing) ... ok
+test_A2_test_merge_unavailable (test_inspector_adversarial.Attacks.test_A2_test_merge_unavailable) ... ok
+test_A3_classic_404_ruleset_visible (test_inspector_adversarial.Attacks.test_A3_classic_404_ruleset_visible) ... ok
+test_A4_graphql_required_disagrees_with_rest (test_inspector_adversarial.Attacks.test_A4_graphql_required_disagrees_with_rest) ... ok
+test_A5_duplicate_job_conflict (test_inspector_adversarial.Attacks.test_A5_duplicate_job_conflict) ... ok
+test_A5_later_page_missing (test_inspector_adversarial.Attacks.test_A5_later_page_missing) ... ok
+test_A5_old_run_sha (test_inspector_adversarial.Attacks.test_A5_old_run_sha) ... ok
+test_A5_pagination_101_complete (test_inspector_adversarial.Attacks.test_A5_pagination_101_complete) ... ok
+test_A6_active_rule_changes_with_same_head (test_inspector_adversarial.Attacks.test_A6_active_rule_changes_with_same_head) ... ok
+test_A6_policy_changes_with_same_head (test_inspector_adversarial.Attacks.test_A6_policy_changes_with_same_head) ... ok
+test_A6_same_head_late_status_change_unpreventable (test_inspector_adversarial.Attacks.test_A6_same_head_late_status_change_unpreventable) ... ok
+test_GH_transport_GET_only (test_inspector_adversarial.Attacks.test_GH_transport_GET_only) ... ok
+test_controls_draft_hold (test_inspector_adversarial.Attacks.test_controls_draft_hold) ... ok
+test_controls_head_change_unknown (test_inspector_adversarial.Attacks.test_controls_head_change_unknown) ... ok
+test_controls_optional_fail_does_not_block_scope (test_inspector_adversarial.Attacks.test_controls_optional_fail_does_not_block_scope) ... ok
+test_controls_required_fail_blocks (test_inspector_adversarial.Attacks.test_controls_required_fail_blocks) ... ok
+test_full_read_with_no_unknown_evidence_is_scoped_only (test_live_get_order.LiveSequence.test_full_read_with_no_unknown_evidence_is_scoped_only) ... ok
+test_no_mutating_requests_collected (test_live_get_order.LiveSequence.test_no_mutating_requests_collected) ... ok
+test_read_rechecks_classic_policy (test_live_get_order.LiveSequence.test_read_rechecks_classic_policy) ... ok
+test_test_merge_failure_not_promoted_to_head_pass (test_live_get_order.LiveSequence.test_test_merge_failure_not_promoted_to_head_pass) ... ok
+test_409_is_head_conflict_not_ruleset_deny (test_new_adversarial_v05.ProspectiveGuardTests.test_409_is_head_conflict_not_ruleset_deny) ... ok
+test_changed_test_merge_sha_is_unknown (test_new_adversarial_v05.ProspectiveGuardTests.test_changed_test_merge_sha_is_unknown) ... ok
+test_dry_run_still_default (test_new_adversarial_v05.ProspectiveGuardTests.test_dry_run_still_default) ... ok
+test_failed_baseline_check_prevents_rule_mutation (test_new_adversarial_v05.ProspectiveGuardTests.test_failed_baseline_check_prevents_rule_mutation) ... ok
+test_late_appearing_test_merge_sha_is_unknown (test_new_adversarial_v05.ProspectiveGuardTests.test_late_appearing_test_merge_sha_is_unknown) ... ok
+test_missing_baseline_check_prevents_rule_mutation (test_new_adversarial_v05.ProspectiveGuardTests.test_missing_baseline_check_prevents_rule_mutation) ... ok
+test_stable_no_merge_sha_only_observed_check_scope (test_new_adversarial_v05.ProspectiveGuardTests.test_stable_no_merge_sha_only_observed_check_scope) ... ok
+test_targeted_refusal_is_identified (test_new_adversarial_v05.ProspectiveGuardTests.test_targeted_refusal_is_identified) ... ok
+test_unrelated_405_does_not_pass_causal_test (test_new_adversarial_v05.ProspectiveGuardTests.test_unrelated_405_does_not_pass_causal_test) ... ok
+test_dry_run_no_external_mutation (test_provider_harness.Safety.test_dry_run_no_external_mutation) ... ok
+test_existing_journal_not_overwritten (test_provider_harness.Safety.test_existing_journal_not_overwritten) ... ok
+test_expected_provider_refusal_and_cleanup (test_provider_harness.Safety.test_expected_provider_refusal_and_cleanup) ... ok
+test_head_changed_aborts_before_merge_and_cleans_up (test_provider_harness.Safety.test_head_changed_aborts_before_merge_and_cleans_up) ... ok
+test_test_repo_only_and_cleanup_when_no_merge_attempt (test_provider_harness.Safety.test_test_repo_only_and_cleanup_when_no_merge_attempt) ... ok
+test_unexpected_merge_is_error_and_cleans_up (test_provider_harness.Safety.test_unexpected_merge_is_error_and_cleans_up) ... ok
+test_unverified_classic_fails_before_writes (test_provider_harness.Safety.test_unverified_classic_fails_before_writes) ... ok
+test_wrong_repo_rejected (test_provider_harness.Safety.test_wrong_repo_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.008s
+
+OK

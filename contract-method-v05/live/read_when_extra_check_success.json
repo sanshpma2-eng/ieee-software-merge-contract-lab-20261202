@@ -1,0 +1,68 @@
+{
+  "checks": [
+    {
+      "app_id": null,
+      "context": "research/required-ci",
+      "result": "PASS",
+      "why": "observed_head_required_check_pass"
+    },
+    {
+      "app_id": null,
+      "context": "research/inspector-only-v05",
+      "result": "PASS",
+      "why": "observed_head_required_check_pass"
+    }
+  ],
+  "decision": "INCONCLUSIVE",
+  "not_merge_authorization": true,
+  "observed_head_sha": "fedd29130c15dfe228129be4148badb022d76eb4",
+  "pr": 6,
+  "read_trace": [
+    {
+      "endpoint": "repos/sanshpma2-eng/ieee-software-merge-contract-lab-20261202/pulls/6",
+      "http": 200
+    },
+    {
+      "endpoint": "repos/sanshpma2-eng/ieee-software-merge-contract-lab-20261202/commits/fedd29130c15dfe228129be4148badb022d76eb4/status?per_page=100",
+      "http": 200
+    },
+    {
+      "endpoint": "repos/sanshpma2-eng/ieee-software-merge-contract-lab-20261202/commits/fedd29130c15dfe228129be4148badb022d76eb4/check-runs?per_page=100&page=1",
+      "http": 200
+    },
+    {
+      "endpoint": "repos/sanshpma2-eng/ieee-software-merge-contract-lab-20261202/branches/main/protection",
+      "http": 200
+    },
+    {
+      "endpoint": "repos/sanshpma2-eng/ieee-software-merge-contract-lab-20261202/rules/branches/main?per_page=100&page=1",
+      "http": 200
+    },
+    {
+      "endpoint": "repos/sanshpma2-eng/ieee-software-merge-contract-lab-20261202/commits/44d466547c9cdfa7b079bffe1da509b112e310fc/status?per_page=100",
+      "http": 200
+    },
+    {
+      "endpoint": "repos/sanshpma2-eng/ieee-software-merge-contract-lab-20261202/commits/44d466547c9cdfa7b079bffe1da509b112e310fc/check-runs?per_page=100&page=1",
+      "http": 200
+    },
+    {
+      "endpoint": "repos/sanshpma2-eng/ieee-software-merge-contract-lab-20261202/pulls/6",
+      "http": 200
+    },
+    {
+      "endpoint": "repos/sanshpma2-eng/ieee-software-merge-contract-lab-20261202/branches/main/protection",
+      "http": 200
+    },
+    {
+      "endpoint": "repos/sanshpma2-eng/ieee-software-merge-contract-lab-20261202/rules/branches/main?per_page=100&page=1",
+      "http": 200
+    }
+  ],
+  "reasons": [
+    "test_merge_not_verified:research/required-ci:required_missing",
+    "test_merge_not_verified:research/inspector-only-v05:required_missing"
+  ],
+  "repo": "sanshpma2-eng/ieee-software-merge-contract-lab-20261202",
+  "scope": "covered_head_checks_only"
+}

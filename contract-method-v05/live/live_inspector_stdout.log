@@ -1,0 +1,64 @@
+PREFLIGHT
+PREFLIGHT_PASS
+✓ Pull request sanshpma2-eng/ieee-software-merge-contract-lab-20261202#6 is marked as "ready for review"
+RULESET_CREATED=28717370
+READ1_MISSING_REQUIRED
+{
+  "decision": "HOLD",
+  "reasons": [
+    "test_merge_not_verified:research/required-ci:required_missing",
+    "test_merge_not_verified:research/inspector-only-v05:required_missing",
+    "required_missing"
+  ],
+  "checks": [
+    {
+      "app_id": null,
+      "context": "research/required-ci",
+      "result": "PASS",
+      "why": "observed_head_required_check_pass"
+    },
+    {
+      "app_id": null,
+      "context": "research/inspector-only-v05",
+      "result": "HOLD",
+      "why": "required_missing"
+    }
+  ],
+  "observed_head_sha": "fedd29130c15dfe228129be4148badb022d76eb4",
+  "scope": "covered_head_checks_only",
+  "not_merge_authorization": true
+}
+REPORT_EXTRA_SUCCESS
+READ2_EXTRA_SUCCESS
+{
+  "decision": "INCONCLUSIVE",
+  "reasons": [
+    "test_merge_not_verified:research/required-ci:required_missing",
+    "test_merge_not_verified:research/inspector-only-v05:required_missing"
+  ],
+  "checks": [
+    {
+      "app_id": null,
+      "context": "research/required-ci",
+      "result": "PASS",
+      "why": "observed_head_required_check_pass"
+    },
+    {
+      "app_id": null,
+      "context": "research/inspector-only-v05",
+      "result": "PASS",
+      "why": "observed_head_required_check_pass"
+    }
+  ],
+  "observed_head_sha": "fedd29130c15dfe228129be4148badb022d76eb4",
+  "scope": "covered_head_checks_only",
+  "not_merge_authorization": true
+}
+LIVE_PROBE_COMPLETED_NO_MERGE_REQUEST
+CLEANUP_RULESET_DELETED=28717370
+✓ Pull request sanshpma2-eng/ieee-software-merge-contract-lab-20261202#6 is converted to "draft"
+CLEANUP_PR6_DRAFT_RESTORED
+CLEANUP_VERIFICATION
+[]
+{"admin":true,"required":["research/required-ci"]}
+{"draft":true,"head":"fedd29130c15dfe228129be4148badb022d76eb4","merge_commit_sha":"44d466547c9cdfa7b079bffe1da509b112e310fc","merged":false,"state":"open"}
