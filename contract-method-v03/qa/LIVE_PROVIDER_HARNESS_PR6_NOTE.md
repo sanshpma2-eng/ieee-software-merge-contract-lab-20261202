@@ -1,0 +1,4 @@
+# Live v0.3 provider mutation harness against test-only GitHub PR6
+
+Executed after initial v0.3 publication. Synthetic user-owned PR6 HEAD fedd29130c15dfe228129be4148badb022d76eb4 had required commit status research/required-ci SUCCESS. Unmodified v0.3 archive (SHA256 5cacd554109f9b18c366fc1ee8a6c8582223a67bc7d38cb3eb43c76bfc6b7981) executed with explicit opt-in merge-attempt, creating temporary ruleset 28716205 requiring missing research/replay-extra-v03. GitHub returned HTTP 405 naming that missing check. The harness removed the rule, verified empty rulesets and unchanged admin-enforced branch protection. PR6 was restored to draft, unmerged. One provider and actor, synthetic fixture; not independent external replication or production defect evidence. Adjacent journal contains 11 redacted request/response events without credentials. This supplement supersedes only the earlier freeze-time statement that the live merge-attempt path had not been exercised.
+
