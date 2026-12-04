@@ -1,0 +1,11 @@
+test_bounded_consumer_withholds_on_actual_block (test_consumer_contract.ConsumerContract.test_bounded_consumer_withholds_on_actual_block) ... ok
+test_changed_head_never_reuses_old_positive (test_consumer_contract.ConsumerContract.test_changed_head_never_reuses_old_positive) ... ok
+test_fault_injected_consumer_claims_ready_on_PR5_E3 (test_consumer_contract.ConsumerContract.test_fault_injected_consumer_claims_ready_on_PR5_E3) ... ok
+test_missing_head_provenance_is_not_ready (test_consumer_contract.ConsumerContract.test_missing_head_provenance_is_not_ready) ... ok
+test_positive_covered_checks_still_not_authorization (test_consumer_contract.ConsumerContract.test_positive_covered_checks_still_not_authorization) ... ok
+test_required_check_failure_prevents_scoped_positive (test_consumer_contract.ConsumerContract.test_required_check_failure_prevents_scoped_positive) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

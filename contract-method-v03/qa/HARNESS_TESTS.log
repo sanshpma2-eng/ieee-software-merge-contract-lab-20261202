@@ -1,0 +1,13 @@
+test_dry_run_no_external_mutation (test_provider_harness.Safety.test_dry_run_no_external_mutation) ... ok
+test_existing_journal_not_overwritten (test_provider_harness.Safety.test_existing_journal_not_overwritten) ... ok
+test_expected_provider_refusal_and_cleanup (test_provider_harness.Safety.test_expected_provider_refusal_and_cleanup) ... ok
+test_head_changed_aborts_before_merge_and_cleans_up (test_provider_harness.Safety.test_head_changed_aborts_before_merge_and_cleans_up) ... ok
+test_test_repo_only_and_cleanup_when_no_merge_attempt (test_provider_harness.Safety.test_test_repo_only_and_cleanup_when_no_merge_attempt) ... ok
+test_unexpected_merge_is_error_and_cleans_up (test_provider_harness.Safety.test_unexpected_merge_is_error_and_cleans_up) ... ok
+test_unverified_classic_fails_before_writes (test_provider_harness.Safety.test_unverified_classic_fails_before_writes) ... ok
+test_wrong_repo_rejected (test_provider_harness.Safety.test_wrong_repo_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.006s
+
+OK

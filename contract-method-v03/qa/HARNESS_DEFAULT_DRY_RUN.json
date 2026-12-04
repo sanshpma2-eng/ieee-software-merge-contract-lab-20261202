@@ -1,0 +1,16 @@
+{
+  "mode": "DRY_RUN",
+  "allowlisted_repo": "sanshpma2-eng/ieee-software-merge-contract-lab-20261202",
+  "pr": 5,
+  "mutations_default": false,
+  "operations": [
+    "GET repo and PR metadata",
+    "GET branch protection and rulesets",
+    "POST temporary test-only ruleset",
+    "GET effective branch rules",
+    "optionally attempt HEAD-bound merge (CAN unexpectedly merge)",
+    "DELETE temporary ruleset and verify cleanup"
+  ],
+  "merge_attempt_enabled": false,
+  "must_be_test_only": true
+}

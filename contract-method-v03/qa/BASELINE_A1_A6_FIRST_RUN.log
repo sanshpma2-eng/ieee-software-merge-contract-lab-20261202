@@ -1,0 +1,35 @@
+test_A1_limited_status_expected_app_unverifiable (test_inspector_adversarial.Attacks.test_A1_limited_status_expected_app_unverifiable) ... ok
+test_A1_wrong_app_when_only_runs (test_inspector_adversarial.Attacks.test_A1_wrong_app_when_only_runs) ... ok
+test_A2_test_merge_sha_failing (test_inspector_adversarial.Attacks.test_A2_test_merge_sha_failing) ... ok
+test_A2_test_merge_unavailable (test_inspector_adversarial.Attacks.test_A2_test_merge_unavailable) ... ok
+test_A3_classic_404_ruleset_visible (test_inspector_adversarial.Attacks.test_A3_classic_404_ruleset_visible) ... ok
+test_A4_graphql_required_disagrees_with_rest (test_inspector_adversarial.Attacks.test_A4_graphql_required_disagrees_with_rest) ... FAIL
+test_A5_duplicate_job_conflict (test_inspector_adversarial.Attacks.test_A5_duplicate_job_conflict) ... ok
+test_A5_later_page_missing (test_inspector_adversarial.Attacks.test_A5_later_page_missing) ... ok
+test_A5_old_run_sha (test_inspector_adversarial.Attacks.test_A5_old_run_sha) ... ok
+test_A5_pagination_101_complete (test_inspector_adversarial.Attacks.test_A5_pagination_101_complete) ... ok
+test_A6_active_rule_changes_with_same_head (test_inspector_adversarial.Attacks.test_A6_active_rule_changes_with_same_head) ... ok
+test_A6_policy_changes_with_same_head (test_inspector_adversarial.Attacks.test_A6_policy_changes_with_same_head) ... ok
+test_A6_same_head_late_status_change_unpreventable (test_inspector_adversarial.Attacks.test_A6_same_head_late_status_change_unpreventable) ... ok
+test_GH_transport_GET_only (test_inspector_adversarial.Attacks.test_GH_transport_GET_only) ... ok
+test_controls_draft_hold (test_inspector_adversarial.Attacks.test_controls_draft_hold) ... ok
+test_controls_head_change_unknown (test_inspector_adversarial.Attacks.test_controls_head_change_unknown) ... ok
+test_controls_optional_fail_does_not_block_scope (test_inspector_adversarial.Attacks.test_controls_optional_fail_does_not_block_scope) ... ok
+test_controls_required_fail_blocks (test_inspector_adversarial.Attacks.test_controls_required_fail_blocks) ... ok
+
+======================================================================
+FAIL: test_A4_graphql_required_disagrees_with_rest (test_inspector_adversarial.Attacks.test_A4_graphql_required_disagrees_with_rest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/IEEE_Software_Improvement_20261203/tests/test_inspector_adversarial.py", line 59, in test_A4_graphql_required_disagrees_with_rest
+    self.assertEqual(m.evaluate(x)['decision'],'INCONCLUSIVE')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'OBSERVED_HEAD_CHECKS_PASS' != 'INCONCLUSIVE'
+- OBSERVED_HEAD_CHECKS_PASS
++ INCONCLUSIVE
+
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.002s
+
+FAILED (failures=1)
